@@ -13,6 +13,7 @@ Verified on Windows with Thunderbird 162.0 in the disposable synthetic profile o
 - Real settings page in the normal remote extension process: notification enable/disable and delay persistence.
 - Add-on disable/re-enable restores and reapplies the header/sidebar/card customisation.
 - Deterministic notification unit tests pass.
+- Published GitHub update path: installed the genuinely incompatible 1.7.25 XPI under 162.0, invoked Thunderbird's update check, downloaded 1.7.26 through its unchanged update URL, and verified it activated with the tested badge and notification preferences preserved.
 
 The 160.0 POP synchronisation evidence and OS audio/toast limitations in GROUPED-NOTIFICATIONS.md still apply. Actual POP startup synchronisation, live mail-provider delivery, OS DND switching, UI scaling and non-Windows platforms were not retested on 162.0. Restart notification tests use native folder events and real disposable folders, with sound playback intercepted. Thunderbird 163 and later remain untested and excluded.
 
