@@ -3,11 +3,11 @@
     "unified-inbox-sender-lines@local.invalid": {
       "updates": [
         {
-          "version": "1.7.25",
-          "update_link": "https://github.com/Econut/ThunderCards/releases/download/v1.7.25/ThunderCards-1.7.25.xpi",
-          "update_hash": "sha256:7e575ab3d3725b96cce0aa70f3875c29a55805dbf517cf2c594f8c8ed10c2a38",
+          "version": "1.7.26",
+          "update_link": "https://github.com/Econut/ThunderCards/releases/download/v1.7.26/ThunderCards-1.7.26.xpi",
+          "update_hash": "sha256:a6595ea34fc3aea32fc56fa9e95dd9a87110f80cdcc0201df06130c66021228a",
           "applications": {
-            "gecko": { "strict_min_version": "160.0", "strict_max_version": "161.*" }
+            "gecko": { "strict_min_version": "160.0", "strict_max_version": "162.*" }
           }
         }
       ]
